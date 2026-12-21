@@ -1,0 +1,4 @@
+target,n_pairs,acc_indonesian,acc_target,correct_ind_wrong_target,wrong_ind_correct_target,mcnemar_p
+javanese,400,0.7825,0.67,73,28,8.635781314660544e-06
+sundanese,400,0.7825,0.555,117,26,5.518637613848173e-15
+minangkabau,400,0.7825,0.7125,51,23,0.0015162236642818601
